@@ -1,10 +1,23 @@
 # Linux-Flags
 
+**A Workstation360 product** · [Live app](https://ws360.github.io/Linux-Flags/) · [LabTime](https://ws360.github.io/LabTime/)
+
 `lɪnʊks@FlagForge:~#`
 
 **FlagForge — rsync, tar, cp & scp commands, explained.** A single-page web app for building Linux file-copy and archive commands without memorizing flags.
 
-## What it does
+## The Workstation360 family
+
+Linux-Flags and LabTime are both built and maintained by **Workstation360 (WS360)**. They share the same FlagForge app.
+
+| Product | What it is | Site | Repo |
+|---|---|---|---|
+| **LabTime** | Workstation360's lab documentation hub: hands-on Linux and cloud lab guides (lɪnʊksCave, cloudCave), with FlagForge built in. | [ws360.github.io/LabTime](https://ws360.github.io/LabTime/) | [ws360/LabTime](https://github.com/ws360/LabTime) |
+| **Linux-Flags** | FlagForge on its own: the rsync, tar, cp & scp command builder as a standalone app. | [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/) | [ws360/Linux-Flags](https://github.com/ws360/Linux-Flags) |
+
+FlagForge is developed in LabTime and published here automatically (see [Where FlagForge is maintained](#where-flagforge-is-maintained)).
+
+## What FlagForge does
 
 - **Pick up to ten flags** for `rsync`, `tar`, `cp` or `scp` (54, 52, 29 and 21 flags), with search and category filters.
 - **See the command build live**, with short flags grouped (`-avz`) and `tar`'s `-f` always placed last (`-czvf archive.tgz`).
@@ -15,9 +28,10 @@
 - **Monitor progress** with rsync's `--info=progress2`, `pv` for tar, `progress` for cp, or scp's built-in meter.
 - **Get the matching restore or unpack command**, plus a "check what's inside first" command.
 
-## Run it
+## Use it
 
-Nothing to install or build. Open [`index.html`](index.html) in a browser.
+- **Online:** [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/), or inside LabTime at [Linux / FlagForge](https://ws360.github.io/LabTime/#doc-flagforge).
+- **Offline:** download [`index.html`](index.html) and open it in a browser. Nothing to install or build.
 
 Your selections are saved in your browser (localStorage), separately for each site you open the app from.
 
@@ -27,18 +41,14 @@ Your selections are saved in your browser (localStorage), separately for each si
 - [How to use it](docs/flagforge-how-to-use.md)
 - [Interactive app](docs/flagforge-app.md)
 
-## Host it on GitHub Pages
-
-1. In this repo, go to **Settings → Pages**.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Pick the `main` branch and the `/ (root)` folder, then click **Save**.
-
-After a minute or two the app is live at `https://ws360.github.io/Linux-Flags/`.
-
-> GitHub Pages on a **private** repo needs a paid GitHub plan (Pro, Team or Enterprise). On a free plan, make the repo public first.
-
-## Source
+## Where FlagForge is maintained
 
 > **Edit FlagForge in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync FlagForge to Linux-Flags](https://github.com/ws360/LabTime/actions/workflows/sync-flagforge.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
 
-FlagForge comes from [LabTime](https://github.com/ws360/LabTime) (`flagforge.html`), where FlagForge is also shown at [Linux / FlagForge](https://ws360.github.io/LabTime/#doc-flagforge). The full commit history stays in LabTime: `git log --full-history -- flagforge.html`.
+The app's source in LabTime is `flagforge.html`, and its full commit history stays there: `git log --full-history -- flagforge.html`.
+
+This repo is published with GitHub Pages from the `main` branch, `/ (root)` folder.
+
+---
+
+© Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
