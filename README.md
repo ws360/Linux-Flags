@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://ws360.github.io/Linux-Flags/"><img src="assets/flagforge-logo.svg" alt="FlagForge logo" width="128"></a>
+</p>
+
 # Linux-Flags
 
 **A Workstation360 product** · [Live app](https://ws360.github.io/Linux-Flags/) · [LabTime](https://ws360.github.io/LabTime/)
