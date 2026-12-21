@@ -39,4 +39,6 @@ After a minute or two the app is live at `https://ws360.github.io/Linux-Flags/`.
 
 ## Source
 
-Copied from [LabTime](https://github.com/ws360/LabTime) (`flagforge.html`, LabTime commit `a6e913b`), where FlagForge is also shown at [Linux / FlagForge](https://ws360.github.io/LabTime/#doc-flagforge). The full commit history stays in LabTime: `git log --full-history -- flagforge.html`.
+> **Edit FlagForge in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync FlagForge to Linux-Flags](https://github.com/ws360/LabTime/actions/workflows/sync-flagforge.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
+
+FlagForge comes from [LabTime](https://github.com/ws360/LabTime) (`flagforge.html`), where FlagForge is also shown at [Linux / FlagForge](https://ws360.github.io/LabTime/#doc-flagforge). The full commit history stays in LabTime: `git log --full-history -- flagforge.html`.
