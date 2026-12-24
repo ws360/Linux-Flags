@@ -1,27 +1,27 @@
 <p align="center">
-  <a href="https://ws360.github.io/Linux-Flags/"><img src="assets/flagforge-logo.svg" alt="FlagForge logo" width="128"></a>
+  <a href="https://ws360.github.io/Linux-Flags/"><img src="assets/flagforge-logo.svg" alt="lɪnʊksForge logo" width="128"></a>
 </p>
 
 # Linux-Flags
 
 **A Workstation360 project** · [Live app](https://ws360.github.io/Linux-Flags/) · [LabTime](https://ws360.github.io/LabTime/)
 
-`lɪnʊks@FlagForge:~#`
+`lɪnʊks@d'Forge:~#`
 
-**FlagForge — rsync, tar, cp & scp commands, explained.** A single-page web app for building Linux file-copy and archive commands without memorizing flags.
+**lɪnʊksForge — rsync, tar, cp & scp commands, explained.** A single-page web app for building Linux file-copy and archive commands without memorizing flags.
 
 ## The Workstation360 family
 
-Linux-Flags and LabTime are both built and maintained by **Workstation360 (WS360)**. They share the same FlagForge app.
+Linux-Flags and LabTime are both built and maintained by **Workstation360 (WS360)**. They share the same lɪnʊksForge app.
 
 | Project | What it is | Site | Repo |
 |---|---|---|---|
-| **LabTime** | Workstation360's lab documentation hub: hands-on Linux and cloud lab guides (lɪnʊksCave, cloudCave), with FlagForge built in. | [ws360.github.io/LabTime](https://ws360.github.io/LabTime/) | [ws360/LabTime](https://github.com/ws360/LabTime) |
-| **Linux-Flags** | FlagForge on its own: the rsync, tar, cp & scp command builder as a standalone app. | [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/) | [ws360/Linux-Flags](https://github.com/ws360/Linux-Flags) |
+| **LabTime** | Workstation360's lab documentation hub: hands-on Linux and cloud lab guides (lɪnʊksCave, cloudCave), with lɪnʊksForge built in. | [ws360.github.io/LabTime](https://ws360.github.io/LabTime/) | [ws360/LabTime](https://github.com/ws360/LabTime) |
+| **Linux-Flags** | lɪnʊksForge on its own: the rsync, tar, cp & scp command builder as a standalone app. | [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/) | [ws360/Linux-Flags](https://github.com/ws360/Linux-Flags) |
 
-FlagForge is developed in LabTime and published here automatically (see [Where FlagForge is maintained](#where-flagforge-is-maintained)).
+lɪnʊksForge is developed in LabTime and published here automatically (see [Where the app is maintained](#where-the-app-is-maintained)).
 
-## What FlagForge does
+## What lɪnʊksForge does
 
 - **Pick up to ten flags** for `rsync`, `tar`, `cp` or `scp` (54, 52, 29 and 21 flags), with search and category filters.
 - **See the command build live**, with short flags grouped (`-avz`) and `tar`'s `-f` always placed last (`-czvf archive.tgz`).
@@ -34,7 +34,7 @@ FlagForge is developed in LabTime and published here automatically (see [Where F
 
 ## Use it
 
-- **Online:** [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/), or inside LabTime at [Linux / FlagForge](https://ws360.github.io/LabTime/#doc-flagforge).
+- **Online:** [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/), or inside LabTime at [d'Forge / Linux-Flags](https://ws360.github.io/LabTime/#doc-linux-flags).
 - **Offline:** download [`index.html`](index.html) and open it in a browser. Nothing to install or build.
 
 Your selections are saved in your browser (localStorage), separately for each site you open the app from.
@@ -45,9 +45,9 @@ Your selections are saved in your browser (localStorage), separately for each si
 - [How to use it](docs/flagforge-how-to-use.md)
 - [Interactive app](docs/flagforge-app.md)
 
-## Where FlagForge is maintained
+## Where the app is maintained
 
-> **Edit FlagForge in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync FlagForge to Linux-Flags](https://github.com/ws360/LabTime/actions/workflows/sync-flagforge.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
+> **Edit lɪnʊksForge in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync lɪnʊksForge to Linux-Flags](https://github.com/ws360/LabTime/actions/workflows/sync-flagforge.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
 
 The app's source in LabTime is `flagforge.html`, and its full commit history stays there: `git log --full-history -- flagforge.html`.
 
