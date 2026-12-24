@@ -4,7 +4,7 @@
 
 # Linux-Flags
 
-**A Workstation360 product** · [Live app](https://ws360.github.io/Linux-Flags/) · [LabTime](https://ws360.github.io/LabTime/)
+**A Workstation360 project** · [Live app](https://ws360.github.io/Linux-Flags/) · [LabTime](https://ws360.github.io/LabTime/)
 
 `lɪnʊks@FlagForge:~#`
 
@@ -14,7 +14,7 @@
 
 Linux-Flags and LabTime are both built and maintained by **Workstation360 (WS360)**. They share the same FlagForge app.
 
-| Product | What it is | Site | Repo |
+| Project | What it is | Site | Repo |
 |---|---|---|---|
 | **LabTime** | Workstation360's lab documentation hub: hands-on Linux and cloud lab guides (lɪnʊksCave, cloudCave), with FlagForge built in. | [ws360.github.io/LabTime](https://ws360.github.io/LabTime/) | [ws360/LabTime](https://github.com/ws360/LabTime) |
 | **Linux-Flags** | FlagForge on its own: the rsync, tar, cp & scp command builder as a standalone app. | [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/) | [ws360/Linux-Flags](https://github.com/ws360/Linux-Flags) |
