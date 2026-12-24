@@ -53,6 +53,10 @@ The app's source in LabTime is `flagforge.html`, and its full commit history sta
 
 This repo is published with GitHub Pages from the `main` branch, `/ (root)` folder.
 
+## License
+
+Code is under the [MIT License](LICENSES/MIT.txt). Guides are under [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt): share them with credit, not commercially. Names, logos and most images are not licensed. Details: [LICENSE.md](LICENSE.md).
+
 ---
 
 © Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
