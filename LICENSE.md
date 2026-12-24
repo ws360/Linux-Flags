@@ -21,6 +21,6 @@ Linux, rsync and other product names belong to their owners.
 
 ## How to credit a guide
 
-> "Guide title" by Workstation360, https://ws360.github.io/Linux-Flags/, licensed under CC BY-NC 4.0. Say if you changed it.
+> "Guide title" by Workstation360, https://linux-flags.workstation360.net/, licensed under CC BY-NC 4.0. Say if you changed it.
 
 For commercial use of the guides, open an issue in this repository.

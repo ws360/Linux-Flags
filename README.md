@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://ws360.github.io/Linux-Flags/"><img src="assets/flagforge-logo.svg" alt="lɪnʊksForge logo" width="128"></a>
+  <a href="https://linux-flags.workstation360.net/"><img src="assets/flagforge-logo.svg" alt="lɪnʊksForge logo" width="128"></a>
 </p>
 
 # Linux-Flags
 
-**A Workstation360 project** · [Live app](https://ws360.github.io/Linux-Flags/) · [LabTime](https://ws360.github.io/LabTime/)
+**A Workstation360 project** · [Live app](https://linux-flags.workstation360.net/) · [LabTime](https://labtime.workstation360.net/)
 
 `lɪnʊks@d'Forge:~#`
 
@@ -16,8 +16,8 @@ Linux-Flags and LabTime are both built and maintained by **Workstation360 (WS360
 
 | Project | What it is | Site | Repo |
 |---|---|---|---|
-| **LabTime** | Workstation360's lab documentation hub: hands-on Linux and cloud lab guides (lɪnʊksCave, cloudCave), with lɪnʊksForge built in. | [ws360.github.io/LabTime](https://ws360.github.io/LabTime/) | [ws360/LabTime](https://github.com/ws360/LabTime) |
-| **Linux-Flags** | lɪnʊksForge on its own: the rsync, tar, cp & scp command builder as a standalone app. | [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/) | [ws360/Linux-Flags](https://github.com/ws360/Linux-Flags) |
+| **LabTime** | Workstation360's lab documentation hub: hands-on Linux and cloud lab guides (lɪnʊksCave, cloudCave), with lɪnʊksForge built in. | [labtime.workstation360.net](https://labtime.workstation360.net/) | [ws360/LabTime](https://github.com/ws360/LabTime) |
+| **Linux-Flags** | lɪnʊksForge on its own: the rsync, tar, cp & scp command builder as a standalone app. | [linux-flags.workstation360.net](https://linux-flags.workstation360.net/) | [ws360/Linux-Flags](https://github.com/ws360/Linux-Flags) |
 
 lɪnʊksForge is developed in LabTime and published here automatically (see [Where the app is maintained](#where-the-app-is-maintained)).
 
@@ -34,7 +34,7 @@ lɪnʊksForge is developed in LabTime and published here automatically (see [Whe
 
 ## Use it
 
-- **Online:** [ws360.github.io/Linux-Flags](https://ws360.github.io/Linux-Flags/), or inside LabTime at [d'Forge / Linux-Flags](https://ws360.github.io/LabTime/#doc-linux-flags).
+- **Online:** [linux-flags.workstation360.net](https://linux-flags.workstation360.net/), or inside LabTime at [d'Forge / Linux-Flags](https://labtime.workstation360.net/#doc-linux-flags).
 - **Offline:** download [`index.html`](index.html) and open it in a browser. Nothing to install or build.
 
 Your selections are saved in your browser (localStorage), separately for each site you open the app from.
@@ -59,4 +59,4 @@ Code is under the [MIT License](LICENSES/MIT.txt). Guides are under [CC BY-NC 4.
 
 ---
 
-© Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
+© Workstation360 (WS360) · [LabTime](https://labtime.workstation360.net/) · [Linux-Flags](https://linux-flags.workstation360.net/)
